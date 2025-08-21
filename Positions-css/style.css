@@ -1,19 +1,23 @@
 .container{
     width: 100%;
     position: relative;
+    
 }
 .child1{
+    display: inline-block;
     position: absolute;
     top: 50px;
     width: 100%;
 } 
 .child2{
+    display: inline-block;
     position: absolute;
     top: 250px;
-    left: 0px;
     width: 100%;
 }
 .subclass1{
+    display: inline-block;
+    padding: 10px;
     position: absolute;
     top: 10px;
     left: 20px;
@@ -21,14 +25,18 @@
     /* border: 5px solid yellow; */
 }
 .subclass2{
+    display: inline-block;
+    padding: 10px;
     position: absolute;
-    top: 10px;
+    top: 10px; 
     left: 390px;
     width: 350px;
     
     /* border: 5px solid rgb(206, 9, 224); */
 }
 .subclass3{
+    padding: 10px;
+    display: inline-block;
     position: absolute;
     top: 10px;
     left: 760px;
@@ -36,15 +44,17 @@
     /* border: 5px solid yellow; */
 }
 .subclass4{
-    position: absolute;
-    top: 10px;
+    padding: 10px;
+    display: inline-block;
+    position: absolute; 
+    top: 10px; 
     left: 1130px;
     width: 350px;
     /* border: 5px solid yellow;*/
 }
 h3{
     position: absolute;
-    top: 0px;
+    top: 10px;
     margin: 0px;
     padding: 10px;
     background-color: black;
